@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignments</title>
+</head>
+<body style="font-family: Arial, sans-serif; padding:20px;">
+
+    <h1>Assignments</h1>
+
+    <!-- Assignment 1 -->
+    <h2>1. Show Less / Show More</h2>
+    <p id="para">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec eget neque sed arcu malesuada
+        fermentum. Aenean vitae sapien at orci consequat varius. 
+        <span id="dots">...</span>
+        <span id="more" style="display:none;">Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+        accusantium doloremque laudantium.</span>
+    </p>
+    <button onclick="toggleText()" id="btn" style="padding:6px 12px; margin-top:5px; cursor:pointer;">
+        Show More
+    </button>
+
+    <hr style="margin:20px 0;">
+
+    <!-- Assignment 2 -->
+    <h2>2. Individual check name and email</h2>
+    <form onsubmit="return checkFields()">
+        Name: <input id="name" type="text" placeholder="enter your name" style="margin:5px;"><br>
+        Email: <input id="email" type="email" placeholder="enter your email" style="margin:5px;"><br>
+        <button type="submit" style="padding:6px 12px; margin-top:5px; cursor:pointer;">Submit</button>
+    </form>
+
+    <hr style="margin:20px 0;">
+
+    <!-- Assignment 3 -->
+    <h2>3. Setting fields and values at a time</h2>
+    <form onsubmit="return checkCampus()">
+        Student Name: <input id="sname" type="text" placeholder="enter your name" style="margin:5px;"><br>
+        Campus: <input id="campus" type="text" placeholder="enter your campus" style="margin:5px;"><br>
+        <button type="submit" style="padding:6px 12px; margin-top:5px; cursor:pointer;">Submit</button>
+    </form>
+
+    <hr style="margin:20px 0;">
+
+    <!-- Assignment 4 -->
+    <h2>4. Modern style div with image</h2>
+    <h1>MADARA UCHIHA</h1>
+    <div id="box" style="width:320px; margin:20px auto; padding:10px; border:2px solid #3498db; border-radius:12px; 
+                         box-shadow:0px 4px 15px rgba(0,0,0,0.2); text-align:center;">
+        <img src="https://dailyanimeart.com/wp-content/uploads/2014/02/naruto-663-madara-juubi-mode-by-i-azu1.jpg?w=302" alt="random" style="width:100%; border-radius:10px;">
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
